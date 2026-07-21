@@ -21,7 +21,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0080_000.yaml, hash: 'sha256:7d74f50bf3c5fce34f9f446f31192da42f09d07827a0dd737e2c106950eb5c10'}
+  - {seq: 0, filename: KR6r0080_000.yaml, hash: 'sha256:8d7a320e1d232d206f920ad071ace011e78f6c6271607f44e9ccfbf9309edd1f'}
   - {seq: 1, filename: KR6r0080_001.yaml, hash: 'sha256:86ed0a9ff97efef0e19993242ba0413e096f06aae1a2ca813f4dbffa7fb1f8bb'}
   - {seq: 2, filename: KR6r0080_002.yaml, hash: 'sha256:604bcdc273a9cb602f91d85de54224df3a5ca75ffce0f79175f74061e2d7bcb2'}
   - {seq: 3, filename: KR6r0080_003.yaml, hash: 'sha256:c0b5f80d30bf94a952ab62a17576fac514a33ed969e60e076730678017ef394f'}
@@ -32,7 +32,7 @@ assets:
   - {seq: 8, filename: KR6r0080_008.yaml, hash: 'sha256:2ae873f4d2e8487b95234233b745ef1f5f2d01a309e59fee737c36a5e3692a4e'}
   - {seq: 9, filename: KR6r0080_009.yaml, hash: 'sha256:5a0b9d0e3dcdbe8932834a3bac98f833c25a084c380c539d59c3a46ae2ab1ee1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0080_000.markers.yaml, hash: 'sha256:70f03bbd2675919a65ae30cf24e6417ad63aab97d7e823ff36ec83b9b2da7c0e'}
+  - {seq: 0, role: markers, filename: assets/KR6r0080_000.markers.yaml, hash: 'sha256:062fddc38da0d5232ca5122fdc8e14f6070bc7eb1036b06b46b4f071b317b999'}
   - {seq: 1, role: markers, filename: assets/KR6r0080_001.markers.yaml, hash: 'sha256:cc5585f6efcf5f08d483b755119269b485d6382b87b859185337494f7e465a96'}
   - {seq: 2, role: markers, filename: assets/KR6r0080_002.markers.yaml, hash: 'sha256:4203e1ecbadda3d8801dee9fc14a3647b0f1a5fbfa63ac2b81b18cc5b7e0b9ec'}
   - {seq: 3, role: markers, filename: assets/KR6r0080_003.markers.yaml, hash: 'sha256:4f39140cdbc77bc81e5d2d6252e06c8e0fc663d377c91fa16e148e8106b8ea90'}
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0080_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1549-A 淨土聖賢錄敘
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0080_X_000-mulu-2
     span:
-    - front
+    - body
     - 641
     - 641
   label: 淨土聖賢錄發凡
@@ -67,7 +67,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0080_X_000-mulu-3
     span:
-    - front
+    - body
     - 2067
     - 2067
   label: 淨土聖賢錄偈
@@ -77,7 +77,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0080_X_000-mulu-4
     span:
-    - front
+    - body
     - 2471
     - 2471
   label: 淨土聖賢錄目次
@@ -5083,7 +5083,7 @@ table_of_contents:
   label: 白鸚鵡
   type: mulu
   level: 1
-hash: sha256:21fd3ad5f225952035029939d19147d69059ec9bd992f3e42d667ba8c8b0cc7e
+hash: sha256:728f70479c4ecf7299cdb1041d8973ff5d20fb6d19cae59fa0d22c8292970b07
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
